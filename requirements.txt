@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+faiss-cpu
+sentence-transformers
+pandas
+numpy
+requests
+beautifulsoup4
+pillow
+python-dotenv
+pytest

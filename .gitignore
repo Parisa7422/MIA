@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# MIA private knowledge base
+mia_knowledge.txt
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
